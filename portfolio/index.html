@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio - Everton-Dev</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="navbar">
+        <nav class="nav-container">
+            <div class="nav-logo">Everton-Dev</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#about">Sobre</a></li>
+                <li><a href="#skills">Habilidades</a></li>
+                <li><a href="#projects">Projetos</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <button id="theme-toggle" class="theme-toggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                Olá, sou <span class="highlight">Everton</span><br>
+                Desenvolvedor Full-Stack
+            </h1>
+            <p class="hero-subtitle">Crio soluções digitais inovadoras que transformam ideias em realidade. Apaixonado por código limpo e experiências incríveis.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">Meus Projetos</a>
+                <a href="#contact" class="btn btn-secondary">Fale Comigo</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="foto everton.jpeg" alt="Foto de perfil - Evert" class="profile-pic" loading="lazy">
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Sobre Mim</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Sou um desenvolvedor apaixonado com foco em desenvolvimento web full-stack. Tenho experiência com Python, JavaScript, React, Node.js e mais. Sempre buscando aprender novas tecnologias e entregar projetos de alta qualidade.</p>
+                    <p>Nos últimos anos, trabalhei em diversos projetos que me ajudaram a aprimorar minhas habilidades em frontend, backend e deploy.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <h3>50+</h3>
+                        <p>Projetos Concluídos</p>
+                    </div>
+                    <div class="stat">
+                        <h3>3</h3>
+                        <p>Anos de Experiência</p>
+                    </div>
+                    <div class="stat">
+                        <h3>10+</h3>
+                        <p>Clientes Satisfeitos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Habilidades</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3><i class="fab fa-html5"></i> Frontend</h3>
+                    <div class="skill-bar">
+                        <span>HTML/CSS/JS</span>
+                        <div class="bar"><div class="progress" data-width="95"></div></div>
+                    </div>
+                    <div class="skill-bar">
+                        <span>React</span>
+                        <div class="bar"><div class="progress" data-width="85"></div></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fab fa-python"></i> Backend</h3>
+                    <div class="skill-bar">
+                        <span>Python/Django</span>
+                        <div class="bar"><div class="progress" data-width="90"></div></div>
+                    </div>
+                    <div class="skill-bar">
+                        <span>Node.js</span>
+                        <div class="bar"><div class="progress" data-width="80"></div></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-database"></i> Banco</h3>
+                    <div class="skill-bar">
+                        <span>PostgreSQL</span>
+                        <div class="bar"><div class="progress" data-width="85"></div></div>
+                    </div>
+                    <div class="skill-bar">
+                        <span>MongoDB</span>
+                        <div class="bar"><div class="progress" data-width="75"></div></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3><i class="fas fa-tools"></i> Ferramentas</h3>
+                    <div class="skill-bar">
+                        <span>Git/Docker</span>
+                        <div class="bar"><div class="progress" data-width="90"></div></div>
+                    </div>
+                    <div class="skill-bar">
+                        <span>AWS</span>
+                        <div class="bar"><div class="progress" data-width="70"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Meus Projetos</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image"></div>
+                    <div class="project-content">
+                        <h3>Teacher AI</h3>
+                        <p>Chatbot de ensino de inglês usando OpenAI GPT. Interface interativa com correção em tempo real.</p>
+                        <div class="project-tech"><span>Python</span><span>OpenAI</span><span>CLI</span></div>
+                        <div class="project-links">
+                            <a href="https://github.com/EvertonSalles-Dev" class="link"><i class="fab fa-github"></i></a>
+                            <a href="https://www.linkedin.com/in/everton-salles-dev-566bb6195/" class="link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image"></div>
+                    <div class="project-content">
+                        <h3>E-commerce Dashboard</h3>
+                        <p>Dashboard completo para gerenciamento de vendas com gráficos interativos e análises em tempo real.</p>
+                        <div class="project-tech"><span>React</span><span>Chart.js</span><span>Node.js</span></div>
+                        <div class="project-links">
+                            <a href="https://github.com/EvertonSalles-Dev" class="link"><i class="fab fa-github"></i></a>
+                            <a href="https://www.linkedin.com/in/everton-salles-dev-566bb6195/" class="link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image"></div>
+                    <div class="project-content">
+                        <h3>Sistema de Tasks</h3>
+                        <p>Aplicação full-stack para gerenciamento de tarefas com autenticação e colaboração em tempo real.</p>
+                        <div class="project-tech"><span>Django</span><span>React</span><span>Socket.io</span></div>
+                        <div class="project-links">
+                            <a href="https://github.com/EvertonSalles-Dev" class="link"><i class="fab fa-github"></i></a>
+                            <a href="https://www.linkedin.com/in/everton-salles-dev-566bb6195/" class="link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image"></div>
+                    <div class="project-content">
+                        <h3>Portfolio Pessoal</h3>
+                        <p>Este portfólio responsivo e moderno construído com HTML, CSS e JavaScript.</p>
+                        <div class="project-tech"><span>HTML</span><span>CSS</span><span>JS</span></div>
+                        <div class="project-links">
+                            <a href="https://github.com/EvertonSalles-Dev" class="link"><i class="fab fa-github"></i></a>
+                            <a href="https://www.linkedin.com/in/everton-salles-dev-566bb6195/" class="link"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>evertondamota12@gmail.com</span>
+                        
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-linkedin"></i>
+                        <span>https://www.linkedin.com</span> 
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-github"></i>
+                        <span>https://github.com</span>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <input type="text" placeholder="Seu Nome" required>
+                    <input type="email" placeholder="Seu Email" required>
+                    <textarea placeholder="Sua Mensagem" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>Everton-Dev. Feito com <i class="fas fa-heart"></i>.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
