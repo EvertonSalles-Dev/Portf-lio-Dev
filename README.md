@@ -130,7 +130,7 @@ Durante o desenvolvimento deste projeto foram aplicados conceitos como:
 
 # 📫 Contato
 
-* 📧 **E-mail:** mailto:evertondamota12@gmail.com
+* 📧 **E-mail:** evertondamota12@gmail.com
 * 💼 **LinkedIn:** https://www.linkedin.com/in/everton-salles
 * 🐙 **GitHub:** https://github.com/EvertonSalles-Dev
 
